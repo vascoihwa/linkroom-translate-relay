@@ -1,5 +1,7 @@
 # Linkroom Muse 번역
 
+이 구성의 이름은 Muse 릴레이 번역이고, 쓰인 방식은 에이전트 릴레이(vascoihwa/toolkit의 patterns/agent-relay.md)다.
+
 이 저장소는 **Linkroom 투자 정보 피드 번역**을 Muse가 이어서 할 수 있게 만든 스킬과 코드예요.
 
 Linkroom 홈페이지에 모이는 해외 X/Telegram 글을 한국어로 번역해서, 미니PC 서버에 다시 보내는 작업이에요. 번역 규칙 원본은 서버가 주는 큐 응답의 `instructions`이고, 이 저장소에는 순서와 거절 대응만 적어 두었어요.

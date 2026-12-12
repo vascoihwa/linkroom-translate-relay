@@ -1,5 +1,7 @@
 # AGENTS.md
 
+이 구성의 이름은 Muse 릴레이 번역이고, 쓰인 방식은 에이전트 릴레이(vascoihwa/toolkit의 patterns/agent-relay.md)다.
+
 이 저장소를 읽는 AI가 Linkroom Muse 번역을 스스로 다시 세울 수 있게 적은 안내예요.
 
 자세한 공통 규칙은 [vascoihwa/toolkit](https://github.com/vascoihwa/toolkit)의 `AGENTS.md`를 따르세요.
