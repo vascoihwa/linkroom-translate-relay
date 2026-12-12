@@ -32,7 +32,8 @@
 숫자 때문에 거절된 경우예요.
 
 - 원문에 영어 숫자 단어나 달 이름이 있을 때만 숫자를 써요.
-- 예: "secondary offering"은 "두 번째 매각"으로, "trilogy"는 "삼부작"으로, 순위는 "금메달"처럼 숫자 없이 써요.
+- 예: "secondary offering"은 "구주 매출"로, "trilogy"는 "삼부작"으로, 순위는 "금메달"처럼 숫자 없이 써요.
+- 숫자를 피하려고 뜻을 바꾸지 말 것.
 - "a quarter" 같은 표현도 숫자로 바꾸지 않아요.
 
 ### translation_placeholder
